@@ -1,0 +1,5 @@
+[
+  {"id":"[SIM-NOTICE-v1]","text":"发现封签异常的买方，应在三日内经约定渠道提交异常报告。","verified":true},
+  {"id":"[SIM-RECEIPT-v1]","text":"纸质签收单缺失时，可使用平台签收记录作为证明。","verified":true},
+  {"id":"[SIM-UNVERIFIED-v1]","text":"这是一个故意没有核验的演示条目。","verified":false}
+]

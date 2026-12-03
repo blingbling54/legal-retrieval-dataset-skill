@@ -1,0 +1,2 @@
+{"id":"fictional-001","segments":[{"id":"f1","role":"finding","text":"买方发现商品封签破损后，于第三天通过约定站内渠道提交图片。买方未保留纸质签收单。"},{"id":"r1","role":"reasoning","text":"依[SIM-NOTICE-v1]，买方应在三日内通过约定渠道提交异常报告。依[SIM-RECEIPT-v1]，纸质签收单缺失时，可使用平台签收记录作为证明。"}]}
+{"id":"fictional-002","segments":[{"id":"c1","role":"claim","text":"买方主张依[SIM-NOTICE-v1]，其报告未超过约定期限。"},{"id":"r1","role":"reasoning","text":"本次只处理款项是否已退回，不判断异常报告的期限。"}]}

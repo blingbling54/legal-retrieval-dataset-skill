@@ -1,0 +1,24 @@
+{
+  "fictional-001": {
+    "extract": {"items":[
+      {"query":"买方发现封签破损后第三天通过约定渠道提交图片，是否符合异常报告期限？","issue_evidence":{"segment_id":"f1","quote":"买方发现商品封签破损后，于第三天通过约定站内渠道提交图片。"},"source_id":"[SIM-NOTICE-v1]","source_evidence":{"segment_id":"r1","quote":"依[SIM-NOTICE-v1]，买方应在三日内通过约定渠道提交异常报告。"}},
+      {"query":"买方未保留纸质签收单时，可以用平台记录证明签收吗？","issue_evidence":{"segment_id":"f1","quote":"买方未保留纸质签收单。"},"source_id":"[SIM-RECEIPT-v1]","source_evidence":{"segment_id":"r1","quote":"依[SIM-RECEIPT-v1]，必须用纸质记录证明签收。"}},
+      {"query":"发现封签异常后必须现场退货吗？","issue_evidence":{"segment_id":"f1","quote":"买方发现商品封签破损"},"source_id":"[SIM-UNVERIFIED-v1]","source_evidence":{"segment_id":"r1","quote":"买方应在三日内通过约定渠道提交异常报告。"}}
+    ]},
+    "review_extract": {"reviews":[{"item_id":1,"accept":true,"reason":"题意和原文一致，依据直接涉及异常报告期限。"}]},
+    "repair": {"items":[
+      {"item_id":2,"query":"买方未保留纸质签收单时，可以用平台记录证明签收吗？","issue_evidence":{"segment_id":"f1","quote":"买方未保留纸质签收单。"},"source_id":"[SIM-RECEIPT-v1]","source_evidence":{"segment_id":"r1","quote":"依[SIM-RECEIPT-v1]，纸质签收单缺失时，可使用平台签收记录作为证明。"}}
+    ]},
+    "review_repair": {"reviews":[{"item_id":2,"accept":true,"reason":"修复后的引文与文书原文一致，依据包含所问证明方式。"}]},
+    "rules": {"items":[
+      {"rule":"封签异常报告应在约定期限内从约定渠道提交。","source_id":"[SIM-NOTICE-v1]","source_evidence":{"segment_id":"r1","quote":"依[SIM-NOTICE-v1]，买方应在三日内通过约定渠道提交异常报告。"}}
+    ]}
+  },
+  "fictional-002": {
+    "extract": {"items":[
+      {"query":"报告超过约定期限时还能主张商品异常吗？","issue_evidence":{"segment_id":"c1","quote":"其报告未超过约定期限。"},"source_id":"[SIM-NOTICE-v1]","source_evidence":{"segment_id":"c1","quote":"买方主张依[SIM-NOTICE-v1]，其报告未超过约定期限。"}}
+    ]},
+    "repair": {"items":[]},
+    "rules": {"items":[]}
+  }
+}
